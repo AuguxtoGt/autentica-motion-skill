@@ -1,0 +1,25 @@
+{
+  "name": "autentica-10k-motion",
+  "version": "1.0.0",
+  "description": "Motion graphics Remotion project celebrating Autentica Engenharia 10K followers milestone",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/media": "4.0.548",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/web": "0.0.368",
+    "typescript": "7.0.2"
+  }
+}
